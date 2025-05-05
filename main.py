@@ -199,13 +199,6 @@ def main():
         if not obstacles:
             spawn_obstacle()
 
-        for obstacle in list(obstacles):
-            obstacle.update()
-            obstacle.draw(SCREEN)
-            if player.dino_rect.colliderect(obstacle.rect):
-                pygame.time.delay(2000)
-                death_count += 1
-                menu(death_count)
 
         draw_background()
         cloud.update()
